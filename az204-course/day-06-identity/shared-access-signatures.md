@@ -3,7 +3,6 @@
 ## Overview
 
 This module covers SAS tokens in detail as a standalone AZ-204 topic: types, when to use them, stored access policies, and implementation.
-
 ---
 
 ## 1. Discover Shared Access Signatures
