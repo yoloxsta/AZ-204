@@ -45,7 +45,6 @@ User Request ──► Nearest Edge POP
 | **Azure Front Door** | Global load balancing + CDN (modern choice) |
 
 ---
-
 ## 2. Control Cache Behavior on Azure CDNs
 
 ### Caching Rules
