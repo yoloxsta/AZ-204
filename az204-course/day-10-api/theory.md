@@ -7,7 +7,6 @@
 - Policies: inbound, backend, outbound, on-error
 - Products, subscriptions, and rate limiting
 - API versioning and revisions
-
 ---
 
 ## 1. What is Azure API Management?
