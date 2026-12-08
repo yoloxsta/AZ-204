@@ -16,7 +16,6 @@
 Azure Logic Apps is a cloud-based platform for creating and running automated workflows that integrate apps, data, services, and systems. It is a fully managed, serverless integration service — you define the workflow declaratively, and Azure handles the execution, scaling, and infrastructure.
 
 ### Core Characteristics
-
 - **Serverless** — no servers to manage; Azure provisions and scales compute automatically
 - **Declarative designer** — build workflows visually in the browser or with code (JSON)
 - **Managed connectors** — 200+ pre-built connectors to SaaS and Azure services
