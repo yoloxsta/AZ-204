@@ -7,7 +7,6 @@
 - Azure Event Hubs: streaming, partitions, consumer groups
 - When to use Event Grid vs Event Hubs
 ---
-
 ## 1. Event-Driven Architecture
 
 In event-driven architecture, components communicate by producing and consuming events. This decouples producers from consumers.
