@@ -10,7 +10,6 @@
 - Logic Apps vs Power Automate vs Durable Functions
 
 ---
-
 ## 1. What Is Azure Logic Apps
 
 Azure Logic Apps is a cloud-based platform for creating and running automated workflows that integrate apps, data, services, and systems. It is a fully managed, serverless integration service — you define the workflow declaratively, and Azure handles the execution, scaling, and infrastructure.
