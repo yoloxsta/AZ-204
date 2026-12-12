@@ -13,7 +13,6 @@ D. Use a blue-green deployment with Azure Traffic Manager
 <details><summary>Answer</summary>B. Deployment slots allow you to deploy to a staging slot and swap to production with zero downtime. This is the built-in App Service feature for this scenario.</details>
 
 ---
-
 ### Question 2
 You are creating an Azure Function that processes messages from a Service Bus queue. The function must process messages in order. What should you configure?
 
