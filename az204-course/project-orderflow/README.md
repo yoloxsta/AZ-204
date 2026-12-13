@@ -88,7 +88,6 @@ Every file in this project maps to a specific AZ-204 exam objective:
 - **Implement Azure Messaging (15-20%)**: Service Bus queues/topics, Event Grid
 - **Implement Cloud Security (20-25%)**: Key Vault, App Configuration, Managed Identity
 - **Monitor, Troubleshoot, and Optimize (15-20%)**: App Insights, logging
-
 ---
 
 ## Project Structure
